@@ -26,6 +26,7 @@
     "render.ParticleManagerMixin",
     "entity.LivingEntityMixin",
     "render.GameRendererMixin",
+    "render.GLXMixin",
     "gui.TextRendererMixin",
     "gui.InventoryMenuScreenMixin",
     "gui.DirectConnectScreenMixin",
@@ -86,6 +87,7 @@
     "render.HttpTextureDownloaderMixin",
     "resourcepacks.CustomResourcePackMetadataMixin",
     "resourcepacks.JsonResourceMetadataMixin",
+    "resourcepacks.TextureUtilMixin",
     "TickTimerMixin"
   ],
   "injectors": {
